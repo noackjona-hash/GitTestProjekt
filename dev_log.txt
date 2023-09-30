@@ -1,0 +1,8 @@
+Initial commit: project structure
+<<<<<<< HEAD
+feat: add base css reset
+=======
+feat: add user model
+feat: add JWT authentication
+fix: token expiration bug
+>>>>>>> feature/auth
